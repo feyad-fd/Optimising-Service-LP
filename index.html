@@ -49,8 +49,10 @@ th,td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px sol
 ul.l{padding-left:22px;margin:8px 0}ul.l li{margin:5px 0}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:20px 0}
 figure{margin:0}
-.proof-image{display:block;height:clamp(240px,34vw,400px);overflow:hidden;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
-.proof-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.proof-image{display:flex;align-items:center;justify-content:center;height:clamp(240px,34vw,400px);overflow:hidden;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+.proof-image img{display:block;width:100%;height:100%;object-fit:contain}
+.proof-image--page{display:block;overflow-y:auto;overflow-x:hidden}
+.proof-image--page img{height:auto}
 figcaption{font-size:17.5px;color:var(--sub);margin-top:8px}figcaption b{color:var(--tx)}
 .seg{display:inline-flex;background:var(--hov);border-radius:999px;padding:4px;margin:8px 0 14px}
 .seg button{font:inherit;font-size:17px;border:0;background:none;color:var(--sub);padding:6px 20px;border-radius:999px;cursor:pointer}
@@ -183,8 +185,8 @@ hr{border:0;border-top:1px solid var(--bd);margin:48px 0 20px}
 <tr><td><b>92%</b> on desktop</td><td><span class="t g">Desktop-first</span> design, <span class="t g">WCAG</span> followed.</td></tr></table>
 <h3>The proof</h3>
 <div class="shots">
-<figure><a class="proof-image" href="images/diag-scroll.png" target="_blank" rel="noopener" aria-label="Open full scroll-depth heatmap"><img src="images/diag-scroll.png" alt="Scroll-depth heatmap showing how far visitors move down the page"></a><figcaption><b>66%</b> stop halfway down · Microsoft Clarity, 30 days</figcaption></figure>
-<figure><a class="proof-image" href="images/diag-attention.png" target="_blank" rel="noopener" aria-label="Open full attention heatmap"><img src="images/diag-attention.png" alt="Attention heatmap showing the highest concentration at the top of the page"></a><figcaption><b>36%</b> of attention sits at the very top</figcaption></figure>
+<figure><a class="proof-image proof-image--page" href="images/diag-scroll.png" target="_blank" rel="noopener" aria-label="Open full scroll-depth heatmap"><img src="images/diag-scroll.png" alt="Scroll-depth heatmap showing how far visitors move down the page"></a><figcaption><b>66%</b> stop halfway down · Microsoft Clarity, 30 days</figcaption></figure>
+<figure><a class="proof-image proof-image--page" href="images/diag-attention.png" target="_blank" rel="noopener" aria-label="Open full attention heatmap"><img src="images/diag-attention.png" alt="Attention heatmap showing the highest concentration at the top of the page"></a><figcaption><b>36%</b> of attention sits at the very top</figcaption></figure>
 <figure><a class="proof-image" href="images/diag-intent.png" target="_blank" rel="noopener" aria-label="Open user intent chart"><img src="images/diag-intent.png" alt="Intent breakdown for 101 dead-click sessions: 65 high intent and 36 medium intent"></a><figcaption><b>65 of 101</b> dead-click sessions were high-intent</figcaption></figure>
 <figure><a class="proof-image" href="images/diag-devices.png" target="_blank" rel="noopener" aria-label="Open device breakdown chart"><img src="images/diag-devices.png" alt="Device breakdown showing 92.35% PC, 6.96% mobile, and 0.70% other"></a><figcaption><b>92.35%</b> of visits were on desktop</figcaption></figure>
 <figure><a class="proof-image" href="images/diag-referrers.png" target="_blank" rel="noopener" aria-label="Open top referrers chart"><img src="images/diag-referrers.png" alt="Top referrers, led by Wiley-owned websites"></a><figcaption><b>9 in 10</b> top traffic sources were Wiley pages</figcaption></figure></div>
