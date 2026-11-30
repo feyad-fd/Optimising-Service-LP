@@ -48,7 +48,9 @@ table{width:100%;border-collapse:collapse;font-size:18px;margin:16px 0;backgroun
 th,td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--bd)}th{font-size:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);font-weight:600}tr:last-child td{border-bottom:0}td:first-child{width:42%}
 ul.l{padding-left:22px;margin:8px 0}ul.l li{margin:5px 0}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:20px 0}
-figure{margin:0}.ph{aspect-ratio:16/10;border:2px dashed var(--bd);border-radius:12px;background:var(--card);display:grid;place-items:center;text-align:center;padding:16px;color:var(--sub);font-size:17.5px}
+figure{margin:0}
+.proof-image{display:block;height:clamp(240px,34vw,400px);overflow:hidden;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+.proof-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 figcaption{font-size:17.5px;color:var(--sub);margin-top:8px}figcaption b{color:var(--tx)}
 .seg{display:inline-flex;background:var(--hov);border-radius:999px;padding:4px;margin:8px 0 14px}
 .seg button{font:inherit;font-size:17px;border:0;background:none;color:var(--sub);padding:6px 20px;border-radius:999px;cursor:pointer}
@@ -182,9 +184,11 @@ hr{border:0;border-top:1px solid var(--bd);margin:48px 0 20px}
 <tr><td><b>92%</b> on desktop</td><td><span class="t g">Desktop-first</span> design, <span class="t g">WCAG</span> followed.</td></tr></table>
 <h3>The proof</h3>
 <div class="shots">
-<figure><div class="ph" data-slot="clarity-scroll">Add screenshot:<br>Clarity scroll-depth map</div><figcaption><b>66%</b> stop halfway down · Microsoft Clarity, 30 days</figcaption></figure>
-<figure><div class="ph" data-slot="clarity-heatmap">Add screenshot:<br>Clarity attention heatmap</div><figcaption><b>36%</b> of attention at the very top</figcaption></figure>
-<figure><div class="ph" data-slot="clarity-dead">Add screenshot:<br>Dead-click recording</div><figcaption><b>101</b> sessions with dead clicks</figcaption></figure></div>
+<figure><a class="proof-image" href="images/diag-scroll.png" target="_blank" rel="noopener" aria-label="Open full scroll-depth heatmap"><img src="images/diag-scroll.png" alt="Scroll-depth heatmap showing how far visitors move down the page"></a><figcaption><b>66%</b> stop halfway down · Microsoft Clarity, 30 days</figcaption></figure>
+<figure><a class="proof-image" href="images/diag-attention.png" target="_blank" rel="noopener" aria-label="Open full attention heatmap"><img src="images/diag-attention.png" alt="Attention heatmap showing the highest concentration at the top of the page"></a><figcaption><b>36%</b> of attention sits at the very top</figcaption></figure>
+<figure><a class="proof-image" href="images/diag-intent.png" target="_blank" rel="noopener" aria-label="Open user intent chart"><img src="images/diag-intent.png" alt="Intent breakdown for 101 dead-click sessions: 65 high intent and 36 medium intent"></a><figcaption><b>65 of 101</b> dead-click sessions were high-intent</figcaption></figure>
+<figure><a class="proof-image" href="images/diag-devices.png" target="_blank" rel="noopener" aria-label="Open device breakdown chart"><img src="images/diag-devices.png" alt="Device breakdown showing 92.35% PC, 6.96% mobile, and 0.70% other"></a><figcaption><b>92.35%</b> of visits were on desktop</figcaption></figure>
+<figure><a class="proof-image" href="images/diag-referrers.png" target="_blank" rel="noopener" aria-label="Open top referrers chart"><img src="images/diag-referrers.png" alt="Top referrers, led by Wiley-owned websites"></a><figcaption><b>9 in 10</b> top traffic sources were Wiley pages</figcaption></figure></div>
 <h3>How the project ran</h3>
 <div class="steps"><div><b>Aug 11</b><span>Research</span></div><div><b>Aug 12</b><span>First draft</span></div><div><b>Aug 18</b><span>Final draft</span></div><div><b>Aug 21</b><span>Development</span></div><div><b>Sep 10</b><span>Launch</span></div></div></section>
 
