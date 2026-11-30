@@ -87,7 +87,7 @@ hr{border:0;border-top:1px solid var(--bd);margin:48px 0 20px}
 @media(max-width:700px){.metrics{grid-template-columns:1fr}.mh{grid-row:auto}}
 .hm{flex:none;height:30%;background:var(--hov);border-radius:6px;display:grid;place-items:center;font-size:15px;color:var(--sub)}.hm.s{height:20%}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}.split .cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.split .big{font-size:clamp(36px,5vw,54px)}.split .shot{position:sticky;top:84px}.split .pg{padding:20px 18px 24px}
-#problem .split{align-items:start}#problem .shot{display:flex;flex-direction:column;min-height:0}#problem .shot .frame{display:flex;flex-direction:column;min-height:0}#problem .shot .pg[data-slot=before-sl2]{height:100px;flex:none;min-height:0;overflow:hidden}
+#problem .split{align-items:start}#problem .shot{display:flex;flex-direction:column;min-height:0}#problem .shot .frame{display:flex;flex-direction:column;min-height:0}#problem .shot .pg[data-slot=before-sl2]{flex:none;min-height:0;overflow:hidden}
 @media(max-width:860px){.split{grid-template-columns:1fr}.split .shot{position:static}}
 .board{position:relative;height:clamp(480px,78vh,800px);border:1px solid var(--bd);border-radius:12px;overflow:hidden;background-color:var(--card);background-image:radial-gradient(var(--bd) 1.6px,transparent 1.8px);background-size:24px 24px;touch-action:pan-y;cursor:grab;outline:none;margin-top:16px}
 .board.on{touch-action:none;box-shadow:0 0 0 2px var(--ac)}.board.drag{cursor:grabbing}.board:fullscreen{height:100vh;border-radius:0}
@@ -225,6 +225,7 @@ hr{border:0;border-top:1px solid var(--bd);margin:48px 0 20px}
 </main>
 <script>
 const pb=document.getElementById('pb');pb.innerHTML='<img src="Live version (1).svg" alt="Live Wiley English Language Editing page">';
+(()=>{const copy=document.querySelector('#problem .split>div'),imageViewport=document.querySelector('#problem [data-slot=before-sl2]');const sync=()=>{imageViewport.style.height=copy.getBoundingClientRect().height+'px'};new ResizeObserver(sync).observe(copy);sync()})();
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));
  document.getElementById('pa').hidden=b.dataset.v!=='a';pb.hidden=b.dataset.v!=='b';document.getElementById('sc').scrollTop=0});
